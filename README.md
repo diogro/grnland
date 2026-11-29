@@ -1,5 +1,9 @@
 # grnland
 
+<!-- badges: start -->
+[![R-CMD-check](https://github.com/diogro/grnland/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/diogro/grnland/actions/workflows/R-CMD-check.yaml)
+<!-- badges: end -->
+
 Individual-based simulations of populations whose phenotypes are the steady
 states of gene regulatory networks (GRNs), evolving on arbitrary adaptive
 landscapes. This package generalises the simulation code behind *Developmental
