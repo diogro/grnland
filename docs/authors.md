@@ -2,11 +2,13 @@
 
 ## Authors
 
-- **Christoph Netz**. Author.
+- **Christoph Netz**. Author. [](https://orcid.org/0000-0001-9309-8964)
 
 - **Diogo Melo**. Author, maintainer.
+  [](https://orcid.org/0000-0002-7603-0092)
 
 - **Lisandro Milocco**. Author.
+  [](https://orcid.org/0000-0003-3953-0407)
 
 ## Citation
 
